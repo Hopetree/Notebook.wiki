@@ -14,3 +14,7 @@ SwitchHosts 是一款免费开源的 hosts 配置客户端软件，可以非常�
 
 ## 华为IP工具(IPOP)
 IPOP 工具是本地IP的管理工具，可以进行IP和端口转发。
+
+## Beyond Compare
+文件对比工具，可以对比代码文件，快速定位代码的不同之处
+
